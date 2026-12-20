@@ -1,0 +1,7 @@
+.container{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    color: cornflowerblue;
+    margin-left: 100px;
+}

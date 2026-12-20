@@ -1,0 +1,122 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(to right,#DA22FF,#9733EE);
+    border-radius: 10px;
+}
+ p{
+    font-family: 'press Start 2P', cursive;
+    
+ }
+ th{
+     color: #74dffc;
+     font-size: 2.5vh;
+ }
+ table{
+    margin-top: 50px;
+    border: 10px solid rgba(76, 11, 228, 0.788);
+ }
+ a{
+     font-size: 2.3vh;
+     color: #74dffc;
+     font-family: 'Roboto', sans-serif;
+ } 
+ body{
+     background-image: url(asset\ photo/CyberPunk2077.jpg);
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-size: 225vh;
+ }
+ td{
+     color: #74dffc;
+     font-size: 2.5vh;
+ }
+ 
+ hr{
+     color: cornflowerblue;
+ }
+ h1{
+     color:#74dffc;
+     margin-left: 15px;
+ }
+.Indonesia{
+    color: red;
+}
+h1{
+    font-family: 'press Start 2P', cursive;
+    letter-spacing: 3px;
+    font-size: 2.5vh;
+    padding-inline: inherit;
+}
+.tes{
+    margin-top: 15px;
+    margin-right: 500px;
+}
+.rubik{
+    margin-left: 250px;
+    margin-top:15px;
+}
+.register{
+    margin-right: 300px;
+    margin-left: 60px;
+    margin: 0px;
+    margin-top: 15px;
+}
+.you{
+    list-style: none;
+    margin-right: 100px;
+}
+.insta{
+    list-style: none;
+    margin-right: 15px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+}
+.hafizh{
+    font-size: 1.7vh;
+}
+.naufal{
+    font-size: 1.7vh;
+}
+.container a{
+    margin-right: 55px;
+}
+.insta{
+    margin-right: 10px;
+}
+a:hover{
+    color: dodgerblue;
+}
+.picture {
+    display: flex;
+    justify-content: center;
+    transition: all 0.5s;
+}
+.picture img:hover{
+    transform: scale(1.1);
+}
+p{
+    margin-left: 880px;
+    color: #74dffc;
+    font-size: 2vh;
+}
+.picture img{
+    margin: 10px;
+    transition: all 0.5s;
+    margin-top: 100px;
+}
+.border{
+    font-family: 'roboto', sans-serif;
+}
+@media (max-width:1408px) {
+    h1 {
+       color: purple;
+       font-family: 'roboto', sans-serif;
+    }
+}
+hr{
+    border-color: blueviolet;
+}

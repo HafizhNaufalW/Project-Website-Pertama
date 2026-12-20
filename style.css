@@ -1,0 +1,115 @@
+.cara{
+    background-color: royalblue;
+}
+
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+}
+nav li{
+    list-style: none;
+    margin-right: 20px;
+}
+.ins{
+    margin-left: 1px;
+    margin-right: auto;
+}
+   
+#judul{
+    text-align: center;
+}
+nav h2{
+    font-family:'Press Start 2P', cursive;
+    font-size: 22px;
+}
+nav h2{
+    letter-spacing: 2px;
+}
+@media (max-width: 476px){
+   body{
+       flex-direction: column;
+   } 
+}
+a{
+    color: dodgerblue;
+}
+.instagram:hover{
+    color: blue;
+}
+.youtube:hover{
+    color: blue;
+}
+.pendaftaran:hover{
+    color: blue;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right,#2193b0,#6dd5ed);
+    border-radius: 10px;
+}
+hr{
+    color:dodgerblue;
+}
+a{
+    color: white;
+    margin-top: 15px;
+    font-family: 'roboto';
+}
+.aduh{
+    font-size: 2.3vh;
+    margin-left: 330px;
+    margin-top: 18px;
+}
+.gimana{
+    font-size: 2.5vh;
+    margin-right: 200px;
+    margin-left: 250px;
+}
+.ya{
+    font-size: 2.5vh;
+    margin-right: 200px;
+}
+#judul{
+    color: white;
+    font-family: 'press start 2p' ;
+    margin-left: 10px;
+    letter-spacing: 3px;
+}
+.terakhir{
+    margin-right: 20px;
+}
+.coy{
+    margin-right: 100px;
+}
+nav ul li{
+    margin-top: 10px;
+    font-size: 1.7vh;
+    list-style: none;
+}
+a:hover{
+    color: blue;
+}
+h1{
+    background-color: white;
+}
+.buat{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'roboto';
+}
+.tutorial{
+    color: dodgerblue;
+}
+.tutorial2{
+    color: dodgerblue;
+}
+.tutorial3{
+    color: dodgerblue;
+}
+hr{
+    border-color: dodgerblue;
+}

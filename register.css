@@ -1,0 +1,214 @@
+.tempat{
+    background-color: white;
+}
+
+
+.nama{
+    height: 25px;
+    width: 350px;
+    font-size: 2vh;
+    margin-bottom: 10px;
+    bottom: 500px;
+}
+.email{
+    height: 30px;
+    width: 350px;
+    font-size: 2vh;
+}
+.tanggal{
+    font-size: 2vh;
+    height: 30px;
+    width: 350px;
+}
+
+
+.halo{
+    background-color: #74dffc;
+    height: 40px;
+    width: 350px;
+    font-size: 2.5vh;
+}
+form{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+.waktu{
+    height: 35px;
+    width: 400px;
+    background-color: transparent;
+}
+.font_nama{
+    font-size: 3vh;
+    justify-content:left;
+
+}
+.font_email{
+    font-size: 3vh;
+}
+.font_tanggal{
+    font-size: 3vh;
+}
+.font_gender{
+    font-size: 3vh;
+}
+.font_les{
+    font-size: 3vh;
+}
+caption{
+    font-size: 3vh;
+}
+a{
+    color: dodgerblue;
+}
+body{
+    background-image: url(asset\ photo/background\ rubik\ bagus.jpg);
+    background-size: cover;
+    height: 100vh;
+    width: auto;
+}.tempat{
+    background: transparent;
+    background-image: none;
+}
+.tabel{
+    background-color: rgba(0, 0, 0, 0.712);
+    position: absolute;
+    left: 38%;
+    margin-bottom: 20%;
+    width: 25%;
+    height: 620px;
+    border-radius: 12px;
+    margin-top: 70px;
+}
+.nama{
+    background: none;
+    border: none;
+    border-bottom: 1px solid dodgerblue;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+ caption{
+    bottom: 10%;
+}
+  
+h3{
+    font-size: 50px;
+    color: white;
+    border-bottom: 5px solid #74dffc;
+    margin-bottom: 30px;
+}
+.email{
+    background: none;
+    border: none;
+    border-bottom: 1px solid dodgerblue;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.tanggal{
+    background: none;
+    border: none;
+    border-bottom: 1px solid dodgerblue;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.halo{
+    transition: 0.2s;
+    color:white;
+    background:none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+nav option{
+    color:white
+}
+.waktu_les{
+    background: none;
+    border: none;
+    border-bottom: 1px solid dodgerblue;
+    width: 350px;
+    height: 30px;
+    font-size: 2.2vh;
+    cursor:pointer;
+    margin-bottom: 15px;
+}
+.halo:hover{
+    background-color: dodgerblue;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    background:linear-gradient(to right,#159957,#155799);
+    padding: 0px;
+    border-radius: 10px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+.keren{
+    margin-right: 20px;
+}
+.bingung{
+    font-size: 2.5vh;
+}
+.saya{
+    font-size: 2.5vh;
+    margin-left: 250px;
+}
+.guys{
+    font-size: 2.5vh;
+    margin-right: 90px;
+
+}
+.bingung{
+    margin-left: 140px;
+    margin-right: 140px;
+}
+.waduh{
+    margin-right: 30px;
+}
+a{
+    color: greenyellow;
+    margin-top: 17px;
+    font-family: 'Roboto', sans-serif;
+}
+h2{
+    color: greenyellow;
+    font-family: 'press start 2p';
+    margin-left: 10px;
+    letter-spacing: 3px;
+}
+nav ul li{
+    margin-top: 10px;
+    margin-right: 10px;
+}
+a:hover{
+    color: #159957;
+}
+hr{
+    border-color: yellowgreen;
+}
+.mie{
+    margin-right: 100px;
+}
+label input{
+    margin: 100px;
+}
+.tabel{
+    font-family: 'roboto', sans-serif;
+}
+.halo{
+    border-color: white;
+}
+#cube{
+    color: black;
+}
+#cook{
+    color: black;
+}
+#soccer{
+    color: black;
+}
